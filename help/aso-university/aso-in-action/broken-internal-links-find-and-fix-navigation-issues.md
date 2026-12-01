@@ -26,6 +26,6 @@ ht-degree: 2%
 
 * 内部リンクの破損がナビゲーションに与える影響を説明し、Adobe Sites Optimizerで確認して対処する方法を示します。
 
-![ ビデオ近日公開予定：壊れた内部リンク：ナビゲーションの問題を見つけて修正](../assets/coming-soon.png)
+![&#x200B; ビデオ近日公開予定：壊れた内部リンク：ナビゲーションの問題を見つけて修正](../assets/coming-soon.png)
 
-詳細な手順と要件については、[Sites Optimizer ドキュメント ](../../documentation/overview.md)を参照してください。
+詳細な手順と要件については、[Sites Optimizer ドキュメント &#x200B;](../../documentation/overview.md)を参照してください。
