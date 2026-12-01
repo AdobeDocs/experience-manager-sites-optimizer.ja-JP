@@ -1,17 +1,17 @@
 ---
-title: 壊れたバックリンクの把握と対処
-description: 壊れたバックリンクとは何か、なぜ重要なのか、また推奨されるアクションを確認する方法について説明します。
+title: 壊れた内部リンク：ナビゲーションの問題を見つけて修正する
+description: 内部リンクの破損がナビゲーションに与える影響を説明し、Adobe Sites Optimizerで確認して対処する方法を示します。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '120'
+source-wordcount: '135'
 ht-degree: 2%
 ---
-# 壊れたバックリンクの把握と対処
+# 壊れた内部リンク：ナビゲーションの問題を見つけて修正する
 
 [!BADGE 近日リリース予定]{type=Informative tooltip="このレッスンは近日公開予定です。 更新プログラムを確認してください。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 学習内容
 
-* 壊れたバックリンクとは何か、なぜ重要なのか、また推奨されるアクションを確認する方法について説明します。
+* 内部リンクの破損がナビゲーションに与える影響を説明し、Adobe Sites Optimizerで確認して対処する方法を示します。
 
-![&#x200B; ビデオ近日公開予定：壊れたバックリンクの理解と対処](../assets/coming-soon.png)
+![&#x200B; ビデオ近日公開予定：壊れた内部リンク：ナビゲーションの問題を見つけて修正](../assets/coming-soon.png)
 
 詳細な手順と要件については、[Sites Optimizer ドキュメント &#x200B;](../../documentation/overview.md)を参照してください。

@@ -1,17 +1,17 @@
 ---
-title: 画像の代替テキストの改善
-description: 代替テキストの目的と、より有用な画像説明の提案を確認する方法について説明します。
+title: 壊れたバックリンク：失われた接続を確認して対処する
+description: 壊れたバックリンクとその重要性、Adobe Sites Optimizerが推奨するアクションのレビュー方法について説明します。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '117'
+source-wordcount: '126'
 ht-degree: 2%
 ---
-# 画像の代替テキストの改善
+# 壊れたバックリンク：失われた接続を確認して対処する
 
 [!BADGE 近日リリース予定]{type=Informative tooltip="このレッスンは近日公開予定です。 更新プログラムを確認してください。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 学習内容
 
-* 代替テキストの目的と、より有用な画像説明の提案を確認する方法について説明します。
+* 壊れたバックリンクとその重要性、Adobe Sites Optimizerが推奨するアクションのレビュー方法について説明します。
 
-![&#x200B; ビデオ近日公開予定：画像の代替テキストを改善](../assets/coming-soon.png)
+![&#x200B; ビデオ近日公開予定：壊れたバックリンク：失われた接続の確認とアドレス指定](../assets/coming-soon.png)
 
 詳細な手順と要件については、[Sites Optimizer ドキュメント &#x200B;](../../documentation/overview.md)を参照してください。
