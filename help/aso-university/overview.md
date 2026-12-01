@@ -1,9 +1,9 @@
 ---
 title: Sites Optimizer大学
 description: Sites Optimizer大学が、web サイトの最適化とSEOの基本を学び、Adobe Experience Manager Sites Optimizerの機会に対応する方法を学ぶことができます。
-source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
+source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
 workflow-type: tm+mt
-source-wordcount: '391'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 
@@ -12,7 +12,7 @@ ht-degree: 3%
 Sites Optimizer大学は、Sites Optimizerの学習機会を把握し、自信を持って活用するのに役立つ学習ハブです。 web サイトの最適化とSEOの背後にある概念を学び、製品のレコメンデーションに対して自分のペースで取り組む方法を確認します。 以下のトピックで参照してください。
 
 >[!NOTE]
->一部の学習コンテンツは、近日公開予定です。 完全なドキュメントについては、[Sites Optimizer ドキュメント &#x200B;](../documentation/overview.md)を参照してください。
+>一部の学習コンテンツは、近日公開予定です。 完全なドキュメントについては、[Sites Optimizer ドキュメント ](../documentation/overview.md)を参照してください。
 
 
 ## ニュースとインサイト {#news-and-insights}
@@ -21,11 +21,11 @@ Sites Optimizer大学は、Sites Optimizerの学習機会を把握し、自信�
 
 ::::landing-cards-container
 :::card
-![&#x200B; パーソナル AI エージェントとは何ですか？](/help/aso-university/assets/coming-soon.png)
+![ パーソナル AI エージェントとは何ですか？](/help/aso-university/assets/coming-soon.png)
 
 パーソナル AI エージェントとは何ですか？
 
-**近日公開予定。** パーソナライズされたAI エージェントとは何か、チャットボットとの違い、タスクを完了するのに役立つ方法について説明します。
+パーソナライズされたAI エージェントとは何か、チャットボットとの違い、タスクを完了するのに役立つ方法について説明します。
 
 [近日リリース予定](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
@@ -41,7 +41,7 @@ Adobe Sites Optimizerを利用する上で何を重視するのか、なぜ重�
 
 SourceでのAutofix：最適化のレビューと適用
 
-**近日公開予定。** ソースでの修正の意味を説明し、サポート対象のオポチュニティのレビューと適用プロセスを示します。
+ソースでの修正の意味を説明し、サポート対象のオポチュニティのレビューと適用プロセスを示します。
 
 [近日リリース予定](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
 :::
@@ -50,7 +50,7 @@ SourceでのAutofix：最適化のレビューと適用
 
 壊れた内部リンク：ナビゲーションの問題を見つけて修正する
 
-**近日公開予定。** 内部リンクの破損がナビゲーションに与える影響を説明し、Adobe Sites Optimizerで確認して対処する方法を示します。
+内部リンクの破損がナビゲーションに与える影響を説明し、Adobe Sites Optimizerで確認して対処する方法を示します。
 
 [近日リリース予定](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
 :::
@@ -59,7 +59,7 @@ SourceでのAutofix：最適化のレビューと適用
 
 壊れたバックリンク：失われた接続を確認して対処する
 
-**近日公開予定。** 壊れたバックリンクとその重要性、Adobe Sites Optimizerが推奨するアクションのレビュー方法について説明します。
+壊れたバックリンクとその重要性、Adobe Sites Optimizerが推奨するアクションのレビュー方法について説明します。
 
 [近日リリース予定](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
 :::
@@ -68,7 +68,7 @@ SourceでのAutofix：最適化のレビューと適用
 
 画像の代替テキスト：説明の確認と改善
 
-**近日公開予定。** 代替テキストの目的を説明し、より有用な画像説明の提案を確認する方法を示します。
+代替テキストの目的を説明し、より有用な画像説明の提案を確認する方法を示します。
 
 [近日リリース予定](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
@@ -82,11 +82,11 @@ H1見出しとメタタグの役割を説明し、Adobe Sites Optimizerの推奨
 [所要時間](aso-in-action/h1-and-meta-tags-review-and-optimize-your-page-signals.md)
 :::
 :::card
-![&#x200B; コンテンツの鮮度：コンテンツのレビューと更新](/help/aso-university/assets/coming-soon.png)
+![ コンテンツの鮮度：コンテンツのレビューと更新](/help/aso-university/assets/coming-soon.png)
 
 コンテンツの鮮度：コンテンツのレビューと更新
 
-**近日公開予定。** コンテンツが古くなった理由と、Adobe Sites Optimizerが注意が必要なページを特定するのにどのように役立つかを説明します。
+コンテンツが古くなった理由と、Adobe Sites Optimizerが注意が必要なページを特定するのにどのように役立つかを説明します。
 
 [近日リリース予定](aso-in-action/content-freshness-review-and-refresh-your-content.md)
 :::
