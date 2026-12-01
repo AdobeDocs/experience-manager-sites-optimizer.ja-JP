@@ -1,12 +1,12 @@
 ---
 title: パーソナル AI エージェントとは何ですか？
-description: パーソナライズされたAI エージェントの概要、チャットボットとの違い、タスクを完了するのに役立つ仕組みなどを解説します。
+description: パーソナライズされたAI エージェントとは何か、チャットボットとの違い、タスクを完了するのに役立つ方法について説明します。
 role: Admin, Leader, User
 level: Beginner
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
 source-wordcount: '117'
 ht-degree: 2%
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 学習内容
 
-* パーソナライズされたAI エージェントの概要、チャットボットとの違い、タスクを完了するのに役立つ仕組みなどを解説します。
+* パーソナライズされたAI エージェントとは何か、チャットボットとの違い、タスクを完了するのに役立つ方法について説明します。
 
 ![近日公開予定のビデオ：個人AI エージェントとは何ですか？](../assets/coming-soon.png)
 
-詳細な手順と要件については、[Sites Optimizer ドキュメント &#x200B;](../../documentation/overview.md)を参照してください。
+詳細な手順と要件については、[Sites Optimizer ドキュメント ](../../documentation/overview.md)を参照してください。
