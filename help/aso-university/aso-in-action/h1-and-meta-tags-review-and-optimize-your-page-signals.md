@@ -124,7 +124,7 @@ H1はページを訪問者に紹介し、タイトルタグはブラウザーで
 
 ### 関連ドキュメント
 
-- [Adobe Sites Optimizerの基本を学ぶ](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-- [無効または欠落しているメタデータの機会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+- [Adobe Sites Optimizerの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/basics)
+- [無効または欠落しているメタデータの機会](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 - [Googleによるタイトルリンクの生成方法](https://developers.google.com/search/docs/appearance/title-link)
 - [Googleで検索スニペットを生成する方法](https://developers.google.com/search/docs/appearance/snippet)
