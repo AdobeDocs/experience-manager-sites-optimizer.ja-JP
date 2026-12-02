@@ -2,10 +2,10 @@
 user-guide-title: Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: これは、ランディングページに表示されるユーザーガイドの説明です。
-source-git-commit: bde4b829ceb9c97cb6510c2efc0fa2d322135d21
+source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
 workflow-type: tm+mt
-source-wordcount: '145'
-ht-degree: 91%
+source-wordcount: '150'
+ht-degree: 92%
 ---
 
 # Experience Manager Sites Optimizer {#content}
@@ -55,14 +55,17 @@ ht-degree: 91%
     + 監査{#preflight-audits}
       + [概要](/help/documentation/preflight/audits.md)
       + [監査結果](/help/documentation/preflight/audit-results.md)
+      + [監査設定](/help/documentation/preflight/audit-settings.md)
       + 監査カテゴリ{#preflight-opportunities}
-        + [アクセシビリティ](/help/documentation/preflight/opportunities/accessibility.md)
+        + アクセシビリティ{#preflight-accessibility}
+          + [概要](/help/documentation/preflight/opportunities/accessibility.md)
+          + [代替テキスト](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
         + SEO{#preflight-seo}
           + [概要](/help/documentation/preflight/opportunities/seo.md)
           + [メタタグ](/help/documentation/preflight/opportunities/seo/metatags.md)
           + [見出し](/help/documentation/preflight/opportunities/seo/headings.md)
           + [内部リンク](/help/documentation/preflight/opportunities/seo/internal-links.md)
-          + [外部リンク](/help/documentation/preflight/opportunities/seo/external-links.md)
+          + [外部リンク数](/help/documentation/preflight/opportunities/seo/external-links.md)
           + [正規](/help/documentation/preflight/opportunities/seo/canonical.md)
           + [本文サイズ](/help/documentation/preflight/opportunities/seo/body-size.md)
           + [Lorem ipsum](/help/documentation/preflight/opportunities/seo/lorem-ipsum.md)
