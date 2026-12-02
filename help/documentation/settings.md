@@ -8,10 +8,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: c372679073253df686a77daccb6cb548622181f5
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '749'
-ht-degree: 100%
+source-wordcount: '796'
+ht-degree: 94%
 ---
 # Sites Optimizer の設定
 
@@ -153,4 +153,8 @@ POST https://graph.microsoft.com/v1.0/sites/{siteId}/permissions
 4. 「**ユーザーに通知する**」をオフにし、「**共有**」をクリックします。
 
 共有が完了したら、ダイアログで「**接続を検証**」をクリックし、「**保存**」をクリックします。
+
+## プリフライト設定
+
+**プリフライト設定** カードは、無視するリンクなど、プリフライト監査の設定を開きます。 Select **設定を管理**&#x200B;して開きます。 権限がある場合は、1つのサイト、または組織全体の設定を変更できます。 詳しくは、[事前監査の設定](./preflight/audit-settings.md)を参照してください。
 
