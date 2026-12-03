@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -23,7 +23,7 @@ ht-degree: 0%
 
 Adobe Sites Optimizerの&#x200B;**H1およびMeta タグ**&#x200B;商談では、ページのメイン見出し、タイトルタグ、メタディスクリプションが改善されています。 キーワード調査、ページ選択、提案された文言のチェックを組み合わせることで、あらゆる変更をゼロから作成するのではなく、推奨事項を確認できます。 編集または承認する変更を決定します。 コンテンツソースの更新とライブページの公開は別のステップです。
 
-関連する一般向け製品ガイダンスについては、[&#x200B; メタデータの機会が無効または見つからない](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)を参照してください。
+関連する一般向け製品ガイダンスについては、[ メタデータの機会が無効または見つからない](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)を参照してください。
 
 この記事は、付属のSites Optimizer大学のビデオで示されているワークフローに従います。
 
@@ -77,7 +77,7 @@ H1はページを訪問者に紹介し、タイトルタグはブラウザーで
 
 関連するグループごとに、システムは最適な適格ページを選択します。 これにより、複数のページが同じ検索意図を競い合うことを防ぐことができます。 適切な一致を行うのに十分な情報がない場合は、推奨を延期できます。
 
-![&#x200B; レッスンの一致プロセスの概念図。 Semrushの検索データとキーワードデータにより、類似の意図を持つクエリのグループに情報を提供します。 関連グループが、最適な対象ページと照合されます。 レコメンデーションは、H1、タイトルタグ、メタディスクリプションごとに評価されるため、すべてのタグで変更が必要なわけではありません。 適切な一致に必要な情報が不足している場合、推奨事項は延期される可能性があります。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![ レッスンの一致プロセスの概念図。 Semrushの検索データとキーワードデータにより、類似の意図を持つクエリのグループに情報を提供します。 関連グループが、最適な対象ページと照合されます。 レコメンデーションは、H1、タイトルタグ、メタディスクリプションごとに評価されるため、すべてのタグで変更が必要なわけではありません。 適切な一致に必要な情報が不足している場合、推奨事項は延期される可能性があります。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *このレッスンでは、検索意図を適切なページに関連付け、各タグのレコメンデーションを個別に評価します。*
 
@@ -95,13 +95,13 @@ H1はページを訪問者に紹介し、タイトルタグはブラウザーで
 
 1. **既存と推奨事項を比較します。** 提案されたテキストが、ページの主題、製品、およびクレームを反映していることを確認します。 キーワードマッチは、コンテンツに適合する場合にのみ有効です。
 
-   ![修正メタタグ テーブルは、H1、Meta タイトル、Meta説明の既存の値と推奨値を比較します。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![修正メタタグ テーブルは、H1、Meta タイトル、Meta説明の既存の値と推奨値を比較します。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *既存の文言を各レコメンデーションと比較します。 Frescopa Coffeeがサンプル データを準備し、ビデオの05:43にキャプチャしました。*
 
 1. **AIの根拠を開く。** 説明はページ自体と並行して読んでください。 その根拠は決定を支持するものであり、事実を調べることに代わるものではない。
 
-   ![AIの根拠ポップオーバーは、Frescopaの名前を維持しながら、提案されたタイトルによって、ページの袋詰めコーヒーとコーヒーのポッドがより明確になる方法を説明します。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![AIの根拠ポップオーバーは、Frescopaの名前を維持しながら、提案されたタイトルによって、ページの袋詰めコーヒーとコーヒーのポッドがより明確になる方法を説明します。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *文言を受け入れる前に、AIの根拠をページと一緒に読みます。 準備されたサンプルデータが06:01にキャプチャされました。*
 
@@ -109,7 +109,7 @@ H1はページを訪問者に紹介し、タイトルタグはブラウザーで
 
 1. **適切な完了アクションを選択します。** **デプロイ済みとしてマーク**&#x200B;を使用すると、他の場所で完了した変更を記録できます。 サポートされている接続を介して承認済み行を適用するには、デモンストレーションされたワークフローで&#x200B;**オーサーへのデプロイ**&#x200B;が使用されます。
 
-   ![3つのレコメンデーション行が選択され、「作成者にデプロイ」ボタンが有効になっています。 バナーに「ローカル シミュレーション：サイトの変更はありません。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)」と書かれている
+   ![3つのレコメンデーション行が選択され、「作成者にデプロイ」ボタンが有効になっています。 バナーに「ローカル シミュレーション：サイトの変更はありません。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}」と書かれている
 
    *Selectは、「オーサリングにデプロイ」を使用する前に行を確認しました。 準備されたサンプル データを使用したローカル シミュレーションが06:21:に取得されました。サイトの変更は発生しませんでした。 ソースを更新しても、ページは公開されません。*
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizerなら、メタデータの問題検出、推奨される�
 
 ### 無効または欠落しているメタデータの機会
 
-Adobeの[無効または不足しているメタデータオポチュニティ &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) ドキュメントでは、メタデータの問題の特定、推奨値の生成、AIの根拠の表示、および推奨事項の編集について説明しています。 H1とMetaのタグのビデオは、レビュープロセスを録画されたインターフェイスで示しています。 変更を適用する前に、自分のサイトの現在の接続要件、権限、デプロイメント手順を確認してください。
+Adobeの[無効または不足しているメタデータオポチュニティ ](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) ドキュメントでは、メタデータの問題の特定、推奨値の生成、AIの根拠の表示、および推奨事項の編集について説明しています。 H1とMetaのタグのビデオは、レビュープロセスを録画されたインターフェイスで示しています。 変更を適用する前に、自分のサイトの現在の接続要件、権限、デプロイメント手順を確認してください。
 
 ## 関連ドキュメント
 
-* [Adobe Sites Optimizerの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [無効または欠落しているメタデータの機会](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Adobe Sites Optimizerの基本を学ぶ](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [無効または欠落しているメタデータの機会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Googleによるタイトルリンクの生成方法](https://developers.google.com/search/docs/appearance/title-link)
 * [Googleで検索スニペットを生成する方法](https://developers.google.com/search/docs/appearance/snippet)
 
