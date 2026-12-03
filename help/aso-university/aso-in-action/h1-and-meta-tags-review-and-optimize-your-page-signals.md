@@ -23,7 +23,7 @@ ht-degree: 0%
 
 Adobe Sites Optimizerの&#x200B;**H1およびMeta タグ**&#x200B;商談では、ページのメイン見出し、タイトルタグ、メタディスクリプションが改善されています。 キーワード調査、ページ選択、提案された文言のチェックを組み合わせることで、あらゆる変更をゼロから作成するのではなく、推奨事項を確認できます。 編集または承認する変更を決定します。 コンテンツソースの更新とライブページの公開は別のステップです。
 
-関連する一般向け製品ガイダンスについては、[&#x200B; メタデータの機会が無効または見つからない](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)を参照してください。
+関連する一般向け製品ガイダンスについては、[&#x200B; メタデータの機会が無効または見つからない](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)を参照してください。
 
 この記事は、付属のSites Optimizer大学のビデオで示されているワークフローに従います。
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizerなら、メタデータの問題検出、推奨される�
 
 ### 無効または欠落しているメタデータの機会
 
-Adobeの[無効または不足しているメタデータオポチュニティ &#x200B;](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) ドキュメントでは、メタデータの問題の特定、推奨値の生成、AIの根拠の表示、および推奨事項の編集について説明しています。 H1とMetaのタグのビデオは、レビュープロセスを録画されたインターフェイスで示しています。 変更を適用する前に、自分のサイトの現在の接続要件、権限、デプロイメント手順を確認してください。
+Adobeの[無効または不足しているメタデータオポチュニティ &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) ドキュメントでは、メタデータの問題の特定、推奨値の生成、AIの根拠の表示、および推奨事項の編集について説明しています。 H1とMetaのタグのビデオは、レビュープロセスを録画されたインターフェイスで示しています。 変更を適用する前に、自分のサイトの現在の接続要件、権限、デプロイメント手順を確認してください。
 
 ## 関連ドキュメント
 
-* [Adobe Sites Optimizerの基本を学ぶ](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [無効または欠落しているメタデータの機会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Adobe Sites Optimizerの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [無効または欠落しているメタデータの機会](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Googleによるタイトルリンクの生成方法](https://developers.google.com/search/docs/appearance/title-link)
 * [Googleで検索スニペットを生成する方法](https://developers.google.com/search/docs/appearance/snippet)
 
