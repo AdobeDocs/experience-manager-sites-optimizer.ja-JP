@@ -17,7 +17,7 @@ ht-degree: 0%
 
 作成者：**Angel Wu**、SEO/GEO コンテンツストラテジスト
 
->[!VIDEO](https://video.tv.adobe.com/v/3508901/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508902/?captions=jpn&learn=on){transcript=true}
 
 レッスンを見て、次の記事を使用してワークフローを確認します。 このチュートリアルでは、用意されたFrescopa Coffeeのサンプルデータとローカルでシミュレートされたデプロイメントを使用します。
 
