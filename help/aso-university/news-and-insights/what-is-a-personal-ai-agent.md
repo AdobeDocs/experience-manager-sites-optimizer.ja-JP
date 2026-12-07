@@ -124,7 +124,7 @@ ht-degree: 1%
 | シグナル | 顧客の行動を把握 |
 |---|---|
 | CDN ログ | JavaScriptを実行しないAIweb クローラーを含む、あらゆるリクエスト |
-| 署名済み要求 | Web Bot Authでリクエストに署名するエージェント。 ChatGPTのクラウドブラウザーからの特定のリクエストに対して、これをAI [ ドキュメント ](https://developers.openai.com/commerce/agent-access)で開きます。 |
+| 署名済み要求 | Web Bot Authでリクエストに署名するエージェント。 ChatGPTのクラウドブラウザーからの特定のリクエストに対して、これをAI [&#x200B; ドキュメント &#x200B;](https://developers.openai.com/commerce/agent-access)で開きます。 |
 | ユーザーエージェント | user-agent文字列で自分自身を名付けるエージェント |
 | ページビーコン | ブラウザーでページをロードし、Adobe Analyticsなどのタグを実行するエージェント |
 | エージェントのみのファイル | エージェント用に作成されたファイルのリクエスト（ページの`llms.txt`またはMarkdown バージョンなど）。 人々はめったにこれらを要求しないので、彼らは強いシグナルです。 |
@@ -143,7 +143,7 @@ AEM Sites Optimizerは、サイト全体でアクセシビリティの問題を�
 
 ### アクセシビリティの問題の機会
 
-[ アクセシビリティの問題の機会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)には、WCAG ガイドラインの各問題、ユーザーへの影響、失敗した要素、およびページ上の表示場所が一覧表示されます。 AIが生成した提案は、**問題の解決方法**&#x200B;の下に表示されます。 修正を自動的にデプロイするには、Sites Optimizer Ultimateが必要です。そうしないと、**承認依頼**&#x200B;がAEM サイト管理者に通知されます。 変更を適用する前に、サイトの要件に関する現在のドキュメントを確認してください。
+[&#x200B; アクセシビリティの問題の機会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)には、WCAG ガイドラインの各問題、ユーザーへの影響、失敗した要素、およびページ上の表示場所が一覧表示されます。 AIが生成した提案は、**問題の解決方法**&#x200B;の下に表示されます。 修正を自動的にデプロイするには、Sites Optimizer Ultimateが必要です。そうしないと、**承認依頼**&#x200B;がAEM サイト管理者に通知されます。 変更を適用する前に、サイトの要件に関する現在のドキュメントを確認してください。
 
 ## よくある質問 {#faq}
 

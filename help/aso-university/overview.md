@@ -12,7 +12,7 @@ ht-degree: 2%
 Sites Optimizer大学は、Sites Optimizerの学習機会を把握し、自信を持って活用するのに役立つ学習ハブです。 web サイトの最適化とSEOの背後にある概念を学び、製品のレコメンデーションに対して自分のペースで取り組む方法を確認します。 以下のトピックで参照してください。
 
 >[!NOTE]
->一部の学習コンテンツは、近日公開予定です。 完全なドキュメントについては、[Sites Optimizer ドキュメント ](../documentation/overview.md)を参照してください。
+>一部の学習コンテンツは、近日公開予定です。 完全なドキュメントについては、[Sites Optimizer ドキュメント &#x200B;](../documentation/overview.md)を参照してください。
 
 
 ## ニュースとインサイト {#news-and-insights}
@@ -30,7 +30,7 @@ Sites Optimizer大学は、Sites Optimizerの学習機会を把握し、自信�
 [所要時間](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
 :::card
-![Personal Agent Optimization readiness ダッシュボード ](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
+![Personal Agent Optimization readiness ダッシュボード &#x200B;](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
 
 パーソナライズされたAI エージェント用にweb サイトを最適化する方法は？
 
@@ -109,7 +109,7 @@ H1見出しとメタタグの役割を説明し、Adobe Sites Optimizerの推奨
 [所要時間](aso-in-action/h1-and-meta-tags-review-and-optimize-your-page-signals.md)
 :::
 :::card
-![ コンテンツの鮮度：コンテンツのレビューと更新](/help/aso-university/assets/coming-soon.png)
+![&#x200B; コンテンツの鮮度：コンテンツのレビューと更新](/help/aso-university/assets/coming-soon.png)
 
 コンテンツの鮮度：コンテンツのレビューと更新
 

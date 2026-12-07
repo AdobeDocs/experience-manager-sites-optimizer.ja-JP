@@ -68,7 +68,7 @@ PAOがSEOやGEOに取って代わることはありません。 エージェン�
 
 アクセスは決定から始まります。どのエージェントを歓迎しますか？ 一部のエージェントをブロックすることは、設定が実際に行った選択を適用する限り、有効な選択です。
 
-プレゼンターの経験では、今日の最も一般的なブロッカーはrobots.txtではありません。 コンテンツ配信ネットワーク（CDN）とファイアウォールのことです。 OpenAI独自のガイダンスでは、ファイアウォールが[ クラウドブラウザーをブロックまたは中断する可能性があることも指摘されています](https://developers.openai.com/commerce/agent-access)。 確認すべき3つの状況：
+プレゼンターの経験では、今日の最も一般的なブロッカーはrobots.txtではありません。 コンテンツ配信ネットワーク（CDN）とファイアウォールのことです。 OpenAI独自のガイダンスでは、ファイアウォールが[&#x200B; クラウドブラウザーをブロックまたは中断する可能性があることも指摘されています](https://developers.openai.com/commerce/agent-access)。 確認すべき3つの状況：
 
 | アドビ製品の普及を阻むもの | 実行内容 |
 |---|---|
@@ -86,7 +86,7 @@ User-Agent: Mozilla/5.0 (X11; Linux x86_64) ... Chrome/156.0.0.0 Safari/537.36
 Signature-Agent: "https://chatgpt.com"
 ```
 
-ユーザーエージェントはLinux上では通常のChrome ブラウザーのように見えるので、OpenAI ボット名を探すルールは一致しません。 `Signature-Agent` ヘッダーは、それを与えるものです。ChatGPTのクラウドブラウザーからのリクエストがこのヘッダーを含む署名を運ぶことができることをOpenAI [ ドキュメント ](https://developers.openai.com/commerce/agent-access)します。 次に、サイトが返したステータスコードを確認します。 「200」は、担当者が終了したことを意味します。 403はブロックされたことを意味します。
+ユーザーエージェントはLinux上では通常のChrome ブラウザーのように見えるので、OpenAI ボット名を探すルールは一致しません。 `Signature-Agent` ヘッダーは、それを与えるものです。ChatGPTのクラウドブラウザーからのリクエストがこのヘッダーを含む署名を運ぶことができることをOpenAI [&#x200B; ドキュメント &#x200B;](https://developers.openai.com/commerce/agent-access)します。 次に、サイトが返したステータスコードを確認します。 「200」は、担当者が終了したことを意味します。 403はブロックされたことを意味します。
 
 ## 担当者が自社のコンテンツを読めるかどうかを確認します？ {#read}
 
@@ -118,7 +118,7 @@ Signature-Agent: "https://chatgpt.com"
 
 小さなテストですが、レッスンは明確です：間違った名前は名前がないよりも悪いことがあります。 名前が見つからない場合は修正にはなりません。 エージェントはアイコンから推測するかもしれませんが、スクリーンリーダーは推測できません。
 
-![ コードエージェントが読み取る3つの異なる方法に名前を付けた、カートとハートの2つのアイコンボタンのイラスト図。 名前が入れ替えられました：カートボタンの名前は「ウィッシュリストに追加」で、ハートボタンの「カートに追加」です。 プレゼンターのテストでは、担当者は10回のうち5回でウィッシュリストをクリックしました。 名前なし：どちらのボタンにも名前はなく、担当者は12回の実行のうち0回でウィッシュリストを最初にクリックしましたが、スクリーンリーダーはボタンの名前を画像から推測できません。 一致する名前：買い物かごボタンは「買い物かごに追加」という名前で、ハートボタンは「ウィッシュリストに追加」という名前で、エージェントとスクリーンリーダーで機能します。](assets/how-to-optimize-websites-for-personal-ai-agents/fig-3-wrong-label.png){width="66%" align="center"}
+![&#x200B; コードエージェントが読み取る3つの異なる方法に名前を付けた、カートとハートの2つのアイコンボタンのイラスト図。 名前が入れ替えられました：カートボタンの名前は「ウィッシュリストに追加」で、ハートボタンの「カートに追加」です。 プレゼンターのテストでは、担当者は10回のうち5回でウィッシュリストをクリックしました。 名前なし：どちらのボタンにも名前はなく、担当者は12回の実行のうち0回でウィッシュリストを最初にクリックしましたが、スクリーンリーダーはボタンの名前を画像から推測できません。 一致する名前：買い物かごボタンは「買い物かごに追加」という名前で、ハートボタンは「ウィッシュリストに追加」という名前で、エージェントとスクリーンリーダーで機能します。](assets/how-to-optimize-websites-for-personal-ai-agents/fig-3-wrong-label.png){width="66%" align="center"}
 
 *間違った名前を指定すると、エージェントの名前が間違って表示される可能性があり、一致する名前のみがスクリーンリーダーでも機能します。*
 
@@ -145,23 +145,23 @@ AEM Sites Optimizerは、アクセシビリティの問題の修正から、個�
 
 ### アクセシビリティの問題の機会
 
-[ アクセシビリティの問題の機会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)は、サイト全体でアクセシビリティの問題を見つけ、それぞれをWeb コンテンツ アクセシビリティ ガイドライン （WCAG）にマッピングします。 各問題について、ガイドライン、ユーザーへの影響、失敗した要素、およびページ上の表示場所が表示され、AIが生成した提案は&#x200B;**問題の解決方法**&#x200B;に示されます。 修正を自動的にデプロイするには、Sites Optimizer Ultimateが必要です。 それ以外の場合は、**承認依頼**&#x200B;から、修正の詳細が記載されたメールがAEM サイト管理者に送信されます。
+[&#x200B; アクセシビリティの問題の機会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)は、サイト全体でアクセシビリティの問題を見つけ、それぞれをWeb コンテンツ アクセシビリティ ガイドライン （WCAG）にマッピングします。 各問題について、ガイドライン、ユーザーへの影響、失敗した要素、およびページ上の表示場所が表示され、AIが生成した提案は&#x200B;**問題の解決方法**&#x200B;に示されます。 修正を自動的にデプロイするには、Sites Optimizer Ultimateが必要です。 それ以外の場合は、**承認依頼**&#x200B;から、修正の詳細が記載されたメールがAEM サイト管理者に送信されます。
 
 ### Personal Agent Optimization （ベータ版）
 
 Personal Agent Optimizationは、共同イノベーションのお客様向けにベータ版で提供されています。 これは、どの個人担当者がサイトにアクセスし、どこで失敗するかを示し、実際の担当者が主要なタスクをテストすることでサイトの準備ができているかをスコア化し、見つけた問題ごとに修正を提案します。 「**準備状況**」タブでは、この記事で扱う項目と同じ項目（アクセス、読み取り、インタラクション）にスコアが分割され、**エージェントテスト** スコアが追加されます。
 
-![ デモサイト frescopa.coffeeの「Readiness」タブにあるAEM Sites Optimizerの「Personal Agent Optimization」ページに、「Example data」というマークが付いています。 2026年11月12日に5つのタスクを行ったMuseによるテストでは、100件中51件の準備状況スコアが得られます。 スコアは、25点中Access 14.4点、25点中Read 15.5点、Interact 25点中6.2点、Agent test 15点25点中に分割されます。 Museが前回のテストで5つのタスクのうち2つを完了し、19の優先度の高い修正へのリンクが記載されているというメモ。](assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png){align="center"}
+![&#x200B; デモサイト frescopa.coffeeの「Readiness」タブにあるAEM Sites Optimizerの「Personal Agent Optimization」ページに、「Example data」というマークが付いています。 2026年11月12日に5つのタスクを行ったMuseによるテストでは、100件中51件の準備状況スコアが得られます。 スコアは、25点中Access 14.4点、25点中Read 15.5点、Interact 25点中6.2点、Agent test 15点25点中に分割されます。 Museが前回のテストで5つのタスクのうち2つを完了し、19の優先度の高い修正へのリンクが記載されているというメモ。](assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png){align="center"}
 
-*Personal Agent Optimization （ベータ版）の「準備状況」タブ。 frescopa.coffeeはAdobeのデモサイトで、数値はサンプルデータです。 [ フルサイズのスクリーンショットを表示](assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png).*
+*Personal Agent Optimization （ベータ版）の「準備状況」タブ。 frescopa.coffeeはAdobeのデモサイトで、数値はサンプルデータです。 [&#x200B; フルサイズのスクリーンショットを表示](assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png).*
 
-個人用エージェント向けの独自のサイトの準備を確認するには、sitesoptimizer.live](https://sitesoptimizer.live/)で[無料チェックを実行します。 ドメインを入力します。ログインは必要ありません。
+個人用エージェント向けの独自のサイトの準備を確認するには、sitesoptimizer.live[&#128279;](https://sitesoptimizer.live/)で無料チェックを実行します。 ドメインを入力します。ログインは必要ありません。
 
 ## よくある質問 {#faq}
 
 ### すべてのボットを参加させずに、個人のエージェントを参加させることはできますか？
 
-はい、CDNまたはファイアウォールで誰が質問しているかを確認できる場合は。 一部のエージェントは通常のブラウザーユーザーエージェントを使用するため、ユーザーエージェントだけに基づくルールではシングルアウトできません。 一部のエージェントは、CDNで確認できる署名であるWeb Bot Authを使用してリクエストに署名します。 例えば、ChatGPTのクラウドブラウザーからのリクエストに署名でき、Akamai、Cloudflare、HUMAN、およびVercelがこれらの署名を自動的に検証する[documents](https://developers.openai.com/commerce/agent-access)などのOpenAIを使用します。 Cloudflareでは、[ カテゴリー別にAI トラフィックを管理することもできます](https://developers.cloudflare.com/changelog/post/2026-07-01-ai-traffic-options/)：検索、エージェント、トレーニング。
+はい、CDNまたはファイアウォールで誰が質問しているかを確認できる場合は。 一部のエージェントは通常のブラウザーユーザーエージェントを使用するため、ユーザーエージェントだけに基づくルールではシングルアウトできません。 一部のエージェントは、CDNで確認できる署名であるWeb Bot Authを使用してリクエストに署名します。 例えば、ChatGPTのクラウドブラウザーからのリクエストに署名でき、Akamai、Cloudflare、HUMAN、およびVercelがこれらの署名を自動的に検証する[documents](https://developers.openai.com/commerce/agent-access)などのOpenAIを使用します。 Cloudflareでは、[&#x200B; カテゴリー別にAI トラフィックを管理することもできます](https://developers.cloudflare.com/changelog/post/2026-07-01-ai-traffic-options/)：検索、エージェント、トレーニング。
 
 ### llms.txtまたはWebMCPが必要ですか？
 
