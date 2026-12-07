@@ -218,7 +218,7 @@ API チェックは何もしません。 サイトやツールを使用する主
 * [WebMCP解説者、W3C Web機械学習コミュニティグループ](https://github.com/webmachinelearning/webmcp)
 * [WebMCP、Chrome for Developers](https://developer.chrome.com/docs/ai/webmcp)
 * [サイトツール，ChatGPT学習](https://learn.chatgpt.com/docs/webmcp)
-* [アクセシビリティの問題に関する商談、AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [アクセシビリティの問題に関する商談、AEM Sites Optimizer](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 
 ## 作者について
 

@@ -145,7 +145,7 @@ AEM Sites Optimizerは、アクセシビリティの問題の修正から、個�
 
 ### アクセシビリティの問題の機会
 
-[&#x200B; アクセシビリティの問題の機会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)は、サイト全体でアクセシビリティの問題を見つけ、それぞれをWeb コンテンツ アクセシビリティ ガイドライン （WCAG）にマッピングします。 各問題について、ガイドライン、ユーザーへの影響、失敗した要素、およびページ上の表示場所が表示され、AIが生成した提案は&#x200B;**問題の解決方法**&#x200B;に示されます。 修正を自動的にデプロイするには、Sites Optimizer Ultimateが必要です。 それ以外の場合は、**承認依頼**&#x200B;から、修正の詳細が記載されたメールがAEM サイト管理者に送信されます。
+[&#x200B; アクセシビリティの問題の機会](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)は、サイト全体でアクセシビリティの問題を見つけ、それぞれをWeb コンテンツ アクセシビリティ ガイドライン （WCAG）にマッピングします。 各問題について、ガイドライン、ユーザーへの影響、失敗した要素、およびページ上の表示場所が表示され、AIが生成した提案は&#x200B;**問題の解決方法**&#x200B;に示されます。 修正を自動的にデプロイするには、Sites Optimizer Ultimateが必要です。 それ以外の場合は、**承認依頼**&#x200B;から、修正の詳細が記載されたメールがAEM サイト管理者に送信されます。
 
 ### Personal Agent Optimization （ベータ版）
 
@@ -169,8 +169,8 @@ Personal Agent Optimizationは、共同イノベーションのお客様向け�
 
 ## 関連ドキュメント {#related-documentation}
 
-* [AEM Sites Optimizer の基本を学ぶ](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [アクセシビリティの問題の機会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [AEM Sites Optimizer の基本を学ぶ](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [アクセシビリティの問題の機会](https://experienceleague.adobe.com/ja/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [Web Content Accessibility Guidelines（WCAG）2.1](https://www.w3.org/TR/WCAG21/)
 * [OpenAI開発者ドキュメント：エージェントへのアクセス](https://developers.openai.com/commerce/agent-access)
 * [Cloudflare changelog:AI トラフィックを管理するための新しいオプション](https://developers.cloudflare.com/changelog/post/2026-07-01-ai-traffic-options/)
