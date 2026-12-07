@@ -16,7 +16,7 @@ ht-degree: 0%
 
 によって&#x200B;**Quentin Yacoub**, SEO/GEO スペシャリスト
 
->[!VIDEO](https://video.tv.adobe.com/v/3509193/?learn=on&enablevpops){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509195/?captions=jpn&learn=on&enablevpops){transcript=true}
 
 Poppyは、Personal Agent Protocolの略で、MetaとSierraのオープンスタンダードで、個人担当者の仕組みについて説明しています
 ビジネスで行っている場合です。 1つのファイル poppy.jsonを`/.well-known/poppy.json`にパブリッシュします。

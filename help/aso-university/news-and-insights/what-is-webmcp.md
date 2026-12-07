@@ -16,7 +16,7 @@ ht-degree: 0%
 
 によって&#x200B;**Quentin Yacoub**, SEO/GEO スペシャリスト
 
->[!VIDEO](https://video.tv.adobe.com/v/3509194/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509205/?captions=jpn&learn=on&enablevpops)
 
 WebMCPは、web ページで個人エージェントが直接呼び出せるツールを公開できる提案されたweb標準です
 オーディエンスが期待する方法でページをクリックします。 W3C Web機械学習コミュニティに組み込まれています
