@@ -5,14 +5,18 @@ badgePreflightSEO: label="プリフライト - SEO" type="Caution" url="../seo.m
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '448'
 ht-degree: 1%
 ---
 # プリフライト - Lorem ipsum audit
 
 **Lorem ipsum**&#x200B;監査は、ページコンテンツに残っているプレースホルダーテキストを検出します。
+
+>[!NOTE]
+>
+>Lorem ipsum監査は非推奨です。 代わりに[用語検索監査](./term-search.md)を使用してください。 サイトを使用する前に、用語の検索を有効にする必要があります。 このプレースホルダーフレーズのチェックを続行するには、検索語句として`lorem ipsum`を設定します。 両方の監査が有効になっている間、Lorem ipsum監査が削除されるまで、各一致する場所は&#x200B;**Lorem ipsum**&#x200B;および&#x200B;**語句検索**&#x200B;の両方で報告されます。
 
 ## これが重要な理由
 
@@ -37,7 +41,7 @@ ht-degree: 1%
 
 ## 既知の制限事項
 
-* **他のプレースホルダーテキスト（「TBD」や「lorem ipsum」を含まない他のラテン語フィラー語）は、「lorem ipsum」のみ：**&#x200B;が検出されません。
+* **他のプレースホルダーテキスト（「TBD」や「lorem ipsum」を含まない他のラテン語フィラー語）は、「lorem ipsum」のみ：**&#x200B;が検出されません。 設定済みの単語と語句を確認するには、[用語検索監査](./term-search.md)を使用します。
 * **ページにハイライト：**&#x200B;は、ページに表示されないため、ページタイトルまたはメタデータには使用できません。 **詳細**&#x200B;と&#x200B;**要素** ボックスを使用して、テキストを検索します。
 
 ## 解決方法

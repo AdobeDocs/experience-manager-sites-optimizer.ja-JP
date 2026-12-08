@@ -5,9 +5,9 @@ badgePreflightSEO: label="プリフライト - SEO" type="Caution" url="./seo.md
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '244'
 ht-degree: 0%
 ---
 # プリフライト - SEO監査
@@ -27,5 +27,6 @@ SEO カテゴリには、次の監査が含まれます。
 * [正規](./seo/canonical.md) - ページの正規リンクを確認します。
 * [&#x200B; ボディサイズ &#x200B;](./seo/body-size.md) - ページ上のボディコンテンツの量を確認します。
 * [Lorem ipsum](./seo/lorem-ipsum.md) - コンテンツに残っているプレースホルダーテキストを検出します。
+* [用語検索](./seo/term-search.md)：組織またはサイト用に設定された単語とフレーズを検索します。オプションで推奨される代替候補が表示されます。
 
 これらの監査の一部には、無視するリンクなど、サイトに対して変更できる設定があります。 「[&#x200B; プリフライト監査設定](../audit-settings.md)」を参照してください。
