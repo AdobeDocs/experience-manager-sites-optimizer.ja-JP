@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: これは、ランディングページに表示されるユーザーガイドの説明です。
-source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '150'
+source-wordcount: '169'
 ht-degree: 92%
 ---
 
@@ -60,6 +60,13 @@ ht-degree: 92%
         + アクセシビリティ{#preflight-accessibility}
           + [概要](/help/documentation/preflight/opportunities/accessibility.md)
           + [代替テキスト](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
+          + [ARIA ラベル](/help/documentation/preflight/opportunities/accessibility/aria-labels.md)
+          + [カラーコントラスト](/help/documentation/preflight/opportunities/accessibility/color-contrast.md)
+          + [キーボードアクセス](/help/documentation/preflight/opportunities/accessibility/keyboard-access.md)
+          + [ページの言語とタイトル](/help/documentation/preflight/opportunities/accessibility/page-language-and-title.md)
+          + [データテーブル](/help/documentation/preflight/opportunities/accessibility/data-tables.md)
+          + [メディアとモーション](/help/documentation/preflight/opportunities/accessibility/media-and-motion.md)
+          + [間隔とターゲットサイズ](/help/documentation/preflight/opportunities/accessibility/spacing-and-target-size.md)
         + SEO{#preflight-seo}
           + [概要](/help/documentation/preflight/opportunities/seo.md)
           + [メタタグ](/help/documentation/preflight/opportunities/seo/metatags.md)
