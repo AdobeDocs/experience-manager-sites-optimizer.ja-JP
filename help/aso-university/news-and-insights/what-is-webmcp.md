@@ -27,4 +27,4 @@ WebMCPを利用することで、エージェントがブラウザーで使用�
 
 ![近日公開予定：WebMCPとは](../assets/coming-soon.png)
 
-詳細な手順と要件については、[Sites Optimizer ドキュメント ](../../documentation/overview.md)を参照してください。
+詳細な手順と要件については、[Sites Optimizer ドキュメント &#x200B;](../../documentation/overview.md)を参照してください。

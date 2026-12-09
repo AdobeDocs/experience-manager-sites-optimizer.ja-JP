@@ -27,4 +27,4 @@ Poppyとして知られるパーソナルエージェントプロトコルは、
 
 ![近日リリース予定：Poppy：パーソナルエージェントプロトコルとは？](../assets/coming-soon.png)
 
-詳細な手順と要件については、[Sites Optimizer ドキュメント ](../../documentation/overview.md)を参照してください。
+詳細な手順と要件については、[Sites Optimizer ドキュメント &#x200B;](../../documentation/overview.md)を参照してください。
