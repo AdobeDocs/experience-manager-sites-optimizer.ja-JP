@@ -2,9 +2,9 @@
 user-guide-title: Sites Optimizer大学
 user-guide-description: Sites Optimizer大学ラーニングハブ
 hide: true
-source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
+source-git-commit: 9724d0afbf496fe1c98dd1f73e10f6be5e889adf
 workflow-type: tm+mt
-source-wordcount: '74'
+source-wordcount: '82'
 ht-degree: 1%
 ---
 
@@ -12,10 +12,10 @@ ht-degree: 1%
 
 + [概要](overview.md)
 + ニュースとインサイト {#news-and-insights}
-  + [個人AI エージェントとは何ですか？](news-and-insights/what-is-a-personal-ai-agent.md)
-  + [パーソナライズされたAI エージェント用にweb サイトを最適化する方法は？](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
-  + [Poppy：パーソナルエージェントプロトコルとは何ですか？](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
-  + [WebMCPとは](news-and-insights/what-is-webmcp.md)
+  + [個人AI エージェントとは何ですか？ （近日リリース予定）](news-and-insights/what-is-a-personal-ai-agent.md)
+  + [パーソナライズされたAI エージェント用にweb サイトを最適化する方法は？ （近日リリース予定）](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+  + [Poppy：パーソナルエージェントプロトコルとは何ですか？ （近日リリース予定）](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+  + [WebMCPとは（近日公開予定）](news-and-insights/what-is-webmcp.md)
 + Adobe Sites Optimizerの実際 {#aso-in-action}
   + [SourceでのAutofix （近日リリース予定）](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
   + [壊れた内部リンク（近日リリース予定）](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)

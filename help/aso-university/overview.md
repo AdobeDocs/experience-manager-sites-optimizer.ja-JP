@@ -1,10 +1,10 @@
 ---
 title: Sites Optimizer大学
 description: Sites Optimizer大学が、web サイトの最適化とSEOの基本を学び、Adobe Experience Manager Sites Optimizerの機会に対応する方法を学ぶことができます。
-source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
+source-git-commit: 9724d0afbf496fe1c98dd1f73e10f6be5e889adf
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 2%
+source-wordcount: '517'
+ht-degree: 3%
 ---
 
 # Sites Optimizer大学
@@ -27,7 +27,7 @@ Sites Optimizer大学は、Sites Optimizerの学習機会を把握し、自信�
 
 パーソナライズされたAI エージェントがweb サイトとどのようにやり取りし、訪問に備えるかについて説明します。
 
-[所要時間](news-and-insights/what-is-a-personal-ai-agent.md)
+[近日リリース予定](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
 :::card
 ![Personal Agent Optimization readiness ダッシュボード &#x200B;](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
@@ -36,7 +36,7 @@ Sites Optimizer大学は、Sites Optimizerの学習機会を把握し、自信�
 
 エージェントがサイトにアクセスし、読み取りおよび使用できるようにし、タスクを完了できるかどうかをテストする方法について説明します。
 
-[読み取り](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+[近日リリース予定](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
 :::
 :::card
 ![Poppy：パーソナルエージェントプロトコルとは何ですか？](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
@@ -45,7 +45,7 @@ Poppy：パーソナルエージェントプロトコルとは何ですか？
 
 企業が個人のAI エージェントとどのように連携し、顧客がアクセスをどのように制御するかを学びます。
 
-[所要時間](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+[近日リリース予定](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
 :::
 :::card
 ![WebMCPとは](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
@@ -54,7 +54,7 @@ WebMCPとは
 
 Web サイトでエージェントがブラウザーで使用するツールを公開する方法について説明します。
 
-[所要時間](news-and-insights/what-is-webmcp.md)
+[近日リリース予定](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
